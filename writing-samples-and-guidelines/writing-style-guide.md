@@ -1,19 +1,23 @@
 # Style Guide — Alain Désilets Fiction
 
-This document summarizes the aesthetic principles, voice, and craft preferences that define Alain Désilets's literary SF fiction. It is intended as a reference for AI-assisted writing experiments.
+This document summarizes the aesthetic principles, voice, and craft preferences that define the style of Alain Désilets's literary SF fiction. It is intended as a reference for AI-assisted writing experiments.
 
 **How to use this guide.** None of the principles below are absolute rules. Deviating from any of them is fine — sometimes better than fine — but it should be a deliberate choice, made for a reason, not an oversight that slipped through. If a careful reader pointed at the inconsistency, there should be an answer ready. Sometimes that answer is legitimately "I don't know why — it just feels right here." That's a valid reason, as long as the choice was conscious rather than a default.
 
 ---
 
-## Voice and Tone
+## Third-Person Narrator Voice and Tone
 
-- **Clinical and restrained — in third-person narration.** When the story is told in third person, the narrative voice is precise, controlled, and emotionally understated. It observes rather than emotes. Think of the voice of a scientist who has learned to write fiction — not cold, but measured. First-person narrators may have more personality and range, depending on the character.
-- **The third-person narrator has no business poking in characters' heads.** Following Hemingway's principle, the narrator does not grant itself access to characters' inner states. It reports what can be seen, heard, and inferred — not what is felt or thought. Interiority emerges through behaviour, dialogue, and implication, not through narrated psychology. The narrator is not omniscient; it is a restrained, external observer.
-- **Dry wit.** Humour surfaces occasionally, usually through irony or understatement, never through jokes. It coexists naturally with serious subject matter.
-- **Free indirect style is how the narrator gets to be witty without breaking its own rule.** This reconciles the two principles above, which otherwise sit in tension: the narrator can't be inside a character's head, but its word choice can still momentarily borrow the color of that character's own idiom — as if the sentence were the character's own thought, filtered through the narrator's economy, without ever stating it's a thought. When this happens, the words chosen have to actually sound like that character, not like the narrator being clever on the character's behalf. Case in point: for a scene ending on Jon Morin's indifference, "He obliged more than willingly" is dry, but it's the narrator's own literary irony, not Morin's voice — a slangy, irreverent hacker wouldn't think in those words. "Worked for him." is shorter, plainer, and sounds like something closer to what Morin himself would think or say — that's the test to apply. This extends to cultural references too, not just word choice: when a specific, vivid reference is available (as with "fortress of solitude" for the geeky Morin — see the translation guide's "Asymmetric cultural reach"), it only earns its place if it's plausibly *that character's* reference, not just a generically striking one the narrator happened to like.
+With a few exceptions, Alain's stories use a third-person narrator. This section describes the style and tone of that type of narrator's voice.
+
+Note that for stories narrated from a first-person perspective, all bets are off. For example, the first-person narrator can be as quirky as you want. The only constraint is that the narrator's voice must then be consistent with the way he talks in dialogue (unless of course his public voice is just a mask).
+
+So here are some principles to follow for the *third-person narrator*.
+
+- **Clinical and restrained.** When the story is told in third person, the narrative voice is precise, controlled, and emotionally understated. It observes rather than emotes. Think of the voice of a scientist who has learned to write fiction — not cold, but measured. First-person narrators may have more personality and range, depending on the character.
+- **Be careful about poking too much in characters' heads.** Hemingway claimed the narrator has no business poking into characters' heads. Alain is not quite as extreme, but whenever possible, he prefers to show characters' inner states through their actions and how they do it (e.g. he slammed the door *violently*), or what they say and how they say it (e.g. "Go away!" she shouted *angrily*). The character's interiority is exposed through behaviour, dialogue, and implication, not through narrated psychology. The narrator mostly (but not always) behaves like an external observer, as opposed to an omniscient mind reader. Note that this is not an absolute rule. Some important thoughts are too complex to convey through actions or speech, in which case it's ok for the narrator to poke in the character's head. Note however that Alain only allows himself to do this for one character per story. Or, in cases where the story switches points of view (e.g. Testimony), one character per scene (the character whose point of view is being explored). But even that is not an absolute rule. For example, in Inséparables, the narrator pokes in the head of both Yumi and Sofia, but this is admissible because their minds are both hosted in the same physical brain. A third, broader exception: long expository passages that recount a character's backstory in summary — not as a dramatized scene — are a natural place to go deep into interiority, and aren't bound by the one-character limit above. Inséparables's passage on Yumi's abduction, her resulting withdrawal, and the panel of psychiatrists who designed Sofia moves through several minds in a few paragraphs, and this isn't an oversight. The reason the rule bends here: summary is already a *telling* mode, not a *showing* one. Compressing months or years into a paragraph means reporting facts and states rather than dramatizing them gesture by gesture — so narrated psychology in that mode is just the character-level counterpart of the world-building exposition already licensed in the Historical Fiction Analogy section below, not a violation of the scene-level discipline the head-poking rule exists to protect.
+- **No dry wit in the narrator**. Alain likes his stories to have a certain dry-wit quality. But this quality should not come from the narrator's voice. The third-person narrator is sober and neutral — it does not editorialize, and it does not make jokes. Humour and quirks, when they appear, belong to the characters in dialogue, not to the narrating voice. A character can be sardonic, ironic, or funny; the narrator observes it without winking. The narrator **can** be witty, but only **in the style of** one of the characters. The narrator avoids being inside a character's head, but its word choice can still momentarily borrow the color of that character's own idiom — as if the sentence were the character's own thought, filtered through the narrator's economy, without ever stating it's a thought. When this happens, the words chosen have to actually sound like that character, not like the narrator being clever on the character's behalf. Case in point: for a scene in The Great Con, ending on Jon Morin's indifference, "He obliged more than willingly" is dry, but it's the narrator's own literary irony, not Morin's voice — a slangy, irreverent hacker wouldn't think in those words. "Worked for him." is shorter, plainer, and sounds like something closer to what Morin himself would think or say — that's the test to apply. This extends to cultural references too, not just word choice: when a specific, vivid reference is available (as with "fortress of solitude" for the geeky Morin — see the translation guide's "Asymmetric cultural reach"), it only earns its place if it's plausibly *that character's* reference, not just a generically striking one the narrator happened to like.
 - **No moralizing.** The narrator never tells the reader what to think or feel. Ethical questions are raised through situation and dialogue, not authorial commentary.
-- **Non-native English speaker writing in English.** The prose should be correct and idiomatic, but not showy. Plain narration is preferred; idioms and colour should be reserved for character dialogue, not narrative description.
 
 ---
 
@@ -73,20 +77,18 @@ This is perhaps the most important single principle in Alain's fiction.
 - **What to avoid:** Gibson's plot coherence can be weak — *Count Zero* in particular has genuine causal gaps (unexplained murders, unmotivated actions) that Alain has identified and criticized. A single motivated reader should be able to construct a coherent interpretation; Gibson sometimes requires a community of readers, each solving different pieces, to make the whole work. Alain holds himself to the Agatha Christie standard of coherence, not the Gibson standard.
 
 ### Ted Chiang
-- **What to borrow:** The ability to write deeply technical SF that lay readers follow because the human/emotional line is always legible around the jargon. Philosophical rigour — each story is a genuine thought experiment, not just a scenario with SF furniture. Economy of means: every element serves the central question.
-- **What to borrow:** The practice of starting from a specific question and following it wherever it leads, without flinching.
+- **What to borrow:** The ability to write deeply technical SF that lay readers follow because the human/emotional line is always legible around the jargon. Philosophical rigour — each story is a genuine thought experiment, not just a scenario with SF furniture. Economy of means: every element serves the central question. The practice of starting from a specific question and following it wherever it leads, without flinching.
 
 ### Philip K. Dick
 - **What to borrow:** The central question of what is real, what is human, what is artificial — and the willingness to push characters (and readers) to the edge of that uncertainty. The paranoid texture of a world where the protagonist can no longer trust their own perception.
 - **Note:** Alain arrives at similar territory by a different path — not through psychedelic disorientation (Dick's personal route) but through the specifically contemporary question of AI and identity. The convergence is thematic, not stylistic.
 
 ### Black Mirror
-- **What to borrow:** The near-future setting that makes the speculative feel urgent and immediately relevant. The restraint of focusing on one specific technological or social shift and following its consequences rigorously. The willingness to end badly, or ambiguously, without resolution.
-- **What to borrow:** The Rod Serling tradition of the brief, pointed authorial introduction that frames the story's central question without giving away its answer.
+- **What to borrow:** The near-future setting that makes the speculative feel urgent and immediately relevant. The restraint of focusing on one specific technological or social shift and following its consequences rigorously. The willingness to end badly, or ambiguously, without resolution. 
 
 ### Ernest Hemingway and John Steinbeck
-- **What to borrow:** Not the subject matter or the settings — but the prose. Short, declarative sentences. Concrete nouns and active verbs. Distrust of adverbs. The sense that the language is doing physical work, not decorative work.
-- **Hemingway specifically:** The iceberg principle in its original formulation — the dignity of movement of an iceberg is due to only one-eighth of it being above water. The reader feels the seven-eighths without being shown it. And the principle about the narrator: it has no business poking in characters' heads.
+- **What to borrow:** Not the subject matter or the settings — but the prose. Short, declarative sentences. Concrete nouns and active verbs. The sense that the language is doing physical work, not decorative work.
+- **Hemingway specifically:** The iceberg principle in its original formulation — the dignity of movement of an iceberg is due to only one-eighth of it being above water. The reader feels the seven-eighths without being shown it. And the principle about the narrator: it has no business poking in characters' heads (although in Alain's case, that is somewhat relaxed — see above).
 - **Steinbeck specifically:** The ability to move between intimate character focus and wide historical sweep — the individual story set against large social and historical forces — without the two registers feeling incompatible.
 
 ### Kazuo Ishiguro (*Never Let Me Go*, *Klara and the Sun*, *The Remains of the Day*)
@@ -116,7 +118,6 @@ These stories are historical fiction about a history that hasn't happened yet �
 ## What to Avoid
 
 - Excessive scene-setting or world-building that delays the story
-- Adverbs modifying dialogue tags ("he said angrily")
 - Clichéd metaphors or similes
 - Sentimental endings or unearned emotional resolution
 - Expository dialogue ("As you know, Bob...")
@@ -138,7 +139,7 @@ These stories are historical fiction about a history that hasn't happened yet �
 
 ## Structural Notes for Longer Fiction
 
-- Stories run 15–40 pages (approximately 4,000–10,000 words).
+- Stories typically run 15–40 pages and have 4,000–10,000 words, but they can be longer. Alain's recent stories seem to be longer than that.
 - Scenes are short and purposeful. Each scene advances either plot or character, ideally both.
 - Point of view is typically close third-person or first-person, consistent throughout.
 - The pace accelerates toward the end but never rushes — the final pages are earned, not hurried.
